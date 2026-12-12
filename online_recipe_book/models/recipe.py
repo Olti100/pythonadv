@@ -9,7 +9,7 @@ class RecipeBase(BaseModel):
     instructions:str
     cuisine:str
     difficulty:str
-    category_id:int
+    category_id:Optional
 
 class RecipeCreate(RecipeBase):
     pass
